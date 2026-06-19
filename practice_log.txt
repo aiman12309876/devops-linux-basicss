@@ -1,0 +1,42 @@
+# DevOps Project 1 - Practice Log
+
+## Date: 2026-06-18
+
+## Commands Executed:
+
+### 1. Basic Navigation
+pwd
+ls
+cd ~
+mkdir decodelabs_devops
+cd decodelabs_devops
+
+### 2. File Creation and Management
+touch commands.md
+echo "# Linux Commands" > commands.md
+cat commands.md
+cp commands.md commands_backup.md
+ls -la
+
+### 3. Directory Creation
+mkdir notes
+mkdir -p src/data
+ls -R
+
+### 4. Viewing and Editing Files
+echo "pwd - print working directory" >> commands.md
+cat commands.md
+
+### 5. Cleanup
+rm commands_backup.md
+rm -rf notes
+
+### 6. Final Project Structure
+mkdir -p ~/decodelabs_devops/{src,docs,temp}
+touch ~/decodelabs_devops/src/main.py
+touch ~/decodelabs_devops/docs/README.md
+echo "print('Project Complete')" > ~/decodelabs_devops/src/main.py
+ls -R ~/decodelabs_devops/
+
+## Summary
+I completed all the basic Linux command exercises required for the DecodeLabs DevOps internship.

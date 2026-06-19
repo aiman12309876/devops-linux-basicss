@@ -1,0 +1,77 @@
+# Linux & Command Line Basics - DecodeLabs Project 1
+
+## Directory Navigation Commands
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| pwd | Print current working directory | pwd |
+| ls | List files and directories | ls |
+| ls -la | List all files with details | ls -la |
+| cd | Change directory | cd /home |
+| cd .. | Go to parent directory | cd .. |
+| cd ~ | Go to home directory | cd ~ |
+
+## File Operations
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| touch | Create empty file | touch file.txt |
+| cat | View file content | cat file.txt |
+| cp | Copy file | cp file.txt file2.txt |
+| mv | Move or rename file | mv file.txt newfile.txt |
+| rm | Remove/delete file | rm file.txt |
+| rm -rf | Force remove directory | rm -rf folder/ |
+
+## Directory Operations
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| mkdir | Create directory | mkdir myfolder |
+| rmdir | Remove empty directory | rmdir myfolder |
+| cp -r | Copy directory recursively | cp -r folder1 folder2 |
+
+## File Permissions
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| chmod | Change file permissions | chmod 755 script.sh |
+| chown | Change file owner | chown user:group file.txt |
+
+## System Commands
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| whoami | Show current user | whoami |
+| date | Show current date/time | date |
+| echo | Print text to screen | echo "Hello" |
+| clear | Clear terminal screen | clear |
+| man | Show manual for a command | man ls |
+
+## Practice Exercises Completed:
+
+### Exercise 1: Directory Navigation
+- Navigated to home directory: `cd ~`
+- Listed all files: `ls -la`
+- Created new directory: `mkdir myproject`
+- Changed into directory: `cd myproject`
+
+### Exercise 2: File Operations
+- Created file: `touch README.md`
+- Wrote content: `echo "# My Project" > README.md`
+- Viewed file: `cat README.md`
+- Copied file: `cp README.md README2.md`
+- Renamed file: `mv README2.md README_backup.md`
+- Deleted file: `rm README_backup.md`
+
+### Exercise 3: Directory Operations
+- Created multiple directories: `mkdir -p project/src project/docs`
+- Listed directory structure: `tree project/`
+- Removed directory: `rm -rf project/`
+
+### Exercise 4: Permissions
+- Created script: `touch script.sh`
+- Made executable: `chmod +x script.sh`
+- Checked permissions: `ls -l script.sh`
+
+### Exercise 5: Combination Commands
+- Created directory structure for a project:
